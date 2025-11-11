@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚽ JOGO DE FUTEBOL - Modo Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🏆 MODO GAME: Torneio de Futebol ⚽</h1>
+    <img src="TRANSFORMERS.jpg" alt="Logo do Jogo de Futebol">
+  </header>
+
+  <main id="game-container">
+    <!-- CONFIGURAÇÃO -->
+    <section id="controls" class="card">
+      <h2>⚙️ Configuração Inicial</h2>
+      <label>JOGADOR 1:
+        <input type="text" id="time1-nome" placeholder="Nome do Time 1" value="STRANGER THINGS">
+      </label>
+      <label>JOGADOR 2:
+        <input type="text" id="time2-nome" placeholder="Nome do Time 2" value="KIMETSU NO YAIBA">
+      </label>
+      <button id="startGame">INICIAR PARTIDA</button>
+      
+      <!-- QR Code para compartilhamento -->
+      <div id="qr-code-container">
+        <h3>📱 Compartilhe o Jogo</h3>
+        <div id="qr-code"></div>
+        <p class="qr-text">Escaneie para acessar em outros dispositivos</p>
+      </div>
+    </section>
+
+    <!-- JOGO -->
+    <section id="game-board" class="card hidden">
+      <div id="placar">
+        <span id="nome-time-1">TIME 1</span>
+        <span id="score">0 - 0</span>
+        <span id="nome-time-2">TIME 2</span>
+      </div>
+
+      <p id="match-status">Partida não iniciada.</p>
+
+      <div id="actions">
+        <button id="goalTime1" disabled>⚽ GOL para TIME 1 (+1)</button>
+        <button id="goalTime2" disabled>⚽ GOL para TIME 2 (+1)</button>
+        <button id="endGame" disabled>🏁 ENCERRAR PARTIDA</button>
+        <button id="resetGame">🔄 NOVO TORNEIO</button>
+      </div>
+      <img src="SIMBOLO DO INTERNACIONAL.png" alt="Logo do Jogo de Futebol">
+
+      <p id="status-message"></p>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p class="creator-info">CRIADOR DO TORNEIO FEITO PELO:<strong>BRENO DA PROGRAMAÇÃO WEB</strong></p>
+    <img src="batalha de robôs.jpg" alt="Logo do Desenvolvedor">
+  
+  <script src="script.js"></script>
+</body>
+</html>
